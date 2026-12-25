@@ -1,4 +1,3 @@
-[Rethesh_GitHub_Profile_README.md]
 <div align="center">
 
 # Hi, I'm Rethesh Narayanagiri 👋
