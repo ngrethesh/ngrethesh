@@ -1,4 +1,4 @@
-[Rethesh_GitHub_Profile_README.md](https://github.com/user-attachments/files/36838666/Rethesh_GitHub_Profile_README.md)
+[Rethesh_GitHub_Profile_README.md]
 <div align="center">
 
 # Hi, I'm Rethesh Narayanagiri 👋
